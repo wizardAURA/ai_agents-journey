@@ -66,7 +66,9 @@ class Hand:
         return self.get_value() == 21 
     def show_hand(self):
         print('''{"Dealers'" if self.dealer else "Your"} hand: ''')
-        for card in self.cards:
+        for card,index in enumerate(self.cards):
+            if index == 0 and self.dealer:
+                print("Hidden card")
             print(card)
         if not self.dealer:
             print(f"Value: {self.get_value()}")
