@@ -1,12 +1,1 @@
-[
-  {
-    "id": 2,
-    "title": "Learn Python",
-    "done": false
-  },
-  {
-    "id": 3,
-    "title": "Learn Python data",
-    "done": false
-  }
-]
+[{"id": 2, "title": "Learn Python", "description": "", "done": false}, {"id": 3, "title": "Learn Python data", "description": "", "done": false}, {"id": 4, "title": "Buy milk", "description": "2L carton", "done": false}]
